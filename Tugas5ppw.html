@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SDA Nusantara</title>
+
+<style>
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f5f5f5;
+  color:#222;
+}
+
+/* NAVBAR */
+
+#navbar{
+  background:#14532d;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+#menu{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  align-items:center;
+}
+
+#menu .brand{
+  margin-right:auto;
+  color:white;
+  font-size:22px;
+  font-weight:bold;
+  padding:20px;
+}
+
+#menu .menu-item a{
+  display:block;
+  padding:20px;
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+#menu .menu-item a:hover{
+  background:#1b5e20;
+}
+
+/* HEADER */
+
+#header{
+  background:linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+  url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  text-align:center;
+  padding:120px 20px;
+}
+
+#judul{
+  font-size:55px;
+  margin:0;
+}
+
+#subjudul{
+  margin-top:20px;
+  font-size:28px;
+  color:#d1fae5;
+}
+
+#deskripsi{
+  margin:30px auto 0;
+  max-width:800px;
+  font-size:18px;
+  line-height:1.8;
+}
+
+/* CONTAINER */
+
+#container{
+  width:90%;
+  margin:auto;
+  padding:50px 0;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  margin-bottom:40px;
+  border-radius:15px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.judul-section{
+  color:#14532d;
+  margin-bottom:20px;
+  font-size:30px;
+}
+
+/* TABLE */
+
+#tableSDA{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+#tableSDA th{
+  background:#14532d;
+  color:white;
+  padding:15px;
+}
+
+#tableSDA td{
+  border:1px solid #ccc;
+  padding:15px;
+  vertical-align:top;
+}
+
+.sda-name{
+  font-weight:bold;
+  color:#14532d;
+  margin-bottom:5px;
+}
+
+.sda-desc{
+  font-size:14px;
+  color:#555;
+}
+
+/* GALLERY */
+
+.gallery{
+  display:flex;
+  gap:25px;
+  margin-top:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.box{
+  width:220px;
+  background:#e8f5e9;
+  padding:35px 20px;
+  border-radius:18px;
+  text-align:center;
+  transition:0.3s;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.box:hover{
+  transform:translateY(-8px) scale(1.03);
+}
+
+.icon{
+  font-size:65px;
+}
+
+.namaSDA{
+  font-size:20px;
+  color:#14532d;
+  font-weight:bold;
+  margin-top:15px;
+}
+
+/* FOOTER */
+
+#footer{
+  background:#14532d;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+#judul{
+  font-size:38px;
+}
+
+#subjudul{
+  font-size:22px;
+}
+
+#deskripsi{
+  font-size:16px;
+}
+
+#menu{
+  flex-wrap:wrap;
+}
+
+.box{
+  width:100%;
+}
+
+#tableSDA{
+  font-size:14px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav id="navbar">
+
+<ul id="menu">
+
+<li class="brand">
+🌿 SDA Nusantara
+</li>
+
+<li class="menu-item">
+<a href="#header">Beranda</a>
+</li>
+
+<li class="menu-item">
+<a href="#dataSDA">Data SDA</a>
+</li>
+
+<li class="menu-item">
+<a href="#galeri">Galeri</a>
+</li>
+
+<li class="menu-item">
+<a href="#kesimpulan">Kesimpulan</a>
+</li>
+
+</ul>
+
+</nav>
+
+<!-- HEADER -->
+
+<header id="header">
+
+<h1 id="judul">
+Sumber Daya Alam Indonesia
+</h1>
+
+<h2 id="subjudul">
+Kekuatan Hari Ini,<br>
+Warisan Masa Depan
+</h2>
+
+<p id="deskripsi">
+Indonesia menyimpan kekayaan alam luar biasa.
+Mengelolanya dengan bijak adalah tanggung jawab kita bersama
+untuk generasi mendatang.
+</p>
+
+</header>
+
+<!-- CONTENT -->
+
+<div id="container">
+
+<!-- TABLE -->
+
+<div class="card" id="dataSDA">
+
+<h2 class="judul-section">
+Data Sumber Daya Alam Indonesia
+</h2>
+
+<table id="tableSDA">
+
+<tr>
+<th>Jenis SDA</th>
+<th>Lokasi</th>
+<th>Manfaat</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>
+<div class="sda-name">SDA Hayati</div>
+<div class="sda-desc">
+Sumber daya dari makhluk hidup seperti tumbuhan dan hewan
+</div>
+</td>
+<td>Kalimantan</td>
+<td>Pangan dan Oksigen</td>
+<td>Penting</td>
+</tr>
+
+<tr>
+<td>
+<div class="sda-name">SDA Mineral</div>
+<div class="sda-desc">
+Hasil tambang seperti emas, nikel, dan batu bara
+</div>
+</td>
+<td>Sulawesi</td>
+<td>Industri dan Teknologi</td>
+<td>Berlimpah</td>
+</tr>
+
+<tr>
+<td>
+<div class="sda-name">SDA Perairan</div>
+<div class="sda-desc">
+Kekayaan laut, sungai, dan hasil perikanan Indonesia
+</div>
+</td>
+<td>Maluku</td>
+<td>Pangan dan Ekspor</td>
+<td>Strategis</td>
+</tr>
+
+<tr>
+<td>
+<div class="sda-name">Energi Baru</div>
+<div class="sda-desc">
+Energi terbarukan seperti panas bumi dan tenaga surya
+</div>
+</td>
+<td>Jawa</td>
+<td>Listrik Bersih</td>
+<td>Berkembang</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- GALERI -->
+
+<div class="card" id="galeri">
+
+<h2 class="judul-section">
+4 Jenis SDA Indonesia
+</h2>
+
+<div class="gallery">
+
+<div class="box" id="hayati">
+<div class="icon">🌿</div>
+<div class="namaSDA">
+SDA Hayati
+</div>
+</div>
+
+<div class="box" id="perairan">
+<div class="icon">🌊</div>
+<div class="namaSDA">
+SDA Perairan
+</div>
+</div>
+
+<div class="box" id="mineral">
+<div class="icon">⛏️</div>
+<div class="namaSDA">
+SDA Mineral
+</div>
+</div>
+
+<div class="box" id="energi">
+<div class="icon">⚡</div>
+<div class="namaSDA">
+Energi Baru
+</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- KESIMPULAN -->
+
+<div class="card" id="kesimpulan">
+
+<h2 class="judul-section">
+Kesimpulan
+</h2>
+
+<p>
+Sumber daya alam Indonesia merupakan aset penting bangsa.
+Dengan pengelolaan yang tepat, SDA dapat menjadi kekuatan ekonomi,
+lingkungan, dan kesejahteraan masyarakat secara berkelanjutan.
+</p>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer id="footer">
+Tugas PPW Modul 5 - STTI NIIT
+</footer>
+
+</body>
+</html>
